@@ -1,0 +1,12 @@
+.private/
+build/
+.gradle/
+local.properties
+.DS_Store
+*.jks
+*.keystore
+*.pass
+*.apk
+*.idsig
+__pycache__/
+*.py[cod]

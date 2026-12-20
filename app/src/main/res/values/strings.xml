@@ -1,0 +1,3 @@
+<resources>
+    <string name="timer_start_description">按家长设置启动计时，开启错码保护后连续输错 5 次请求待机。不读取屏幕内容，不监听按键。</string>
+</resources>
